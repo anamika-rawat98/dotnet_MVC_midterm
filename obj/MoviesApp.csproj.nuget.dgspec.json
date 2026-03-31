@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Midterm/MoviesApp/MoviesApp/MoviesApp.csproj": {}
+    "/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 4/MoviesApp/MoviesApp.csproj": {}
   },
   "projects": {
-    "/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Midterm/MoviesApp/MoviesApp/MoviesApp.csproj": {
+    "/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 4/MoviesApp/MoviesApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Midterm/MoviesApp/MoviesApp/MoviesApp.csproj",
+        "projectUniqueName": "/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 4/MoviesApp/MoviesApp.csproj",
         "projectName": "MoviesApp",
-        "projectPath": "/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Midterm/MoviesApp/MoviesApp/MoviesApp.csproj",
+        "projectPath": "/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 4/MoviesApp/MoviesApp.csproj",
         "packagesPath": "/Users/anamikarawat/.nuget/packages/",
-        "outputPath": "/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Midterm/MoviesApp/MoviesApp/obj/",
+        "outputPath": "/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 4/MoviesApp/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/anamikarawat/.nuget/NuGet/NuGet.Config"
@@ -57,6 +57,10 @@
               "suppressParent": "All",
               "target": "Package",
               "version": "[10.0.3, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
             }
           },
           "imports": [
